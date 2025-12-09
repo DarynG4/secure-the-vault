@@ -1,4 +1,5 @@
-let code1 = 7 + 3;
+let code1;
+code1 = 7 + 3;
 
 let code2 = 50 - 20 / 2;
 
